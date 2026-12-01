@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "year": 2027,
+  "event": {
+    "id": "89f05940-52b9-49b8-827d-30f1bb2d4fc9",
+    "name": "SEPANG TEST",
+    "circuit": "Petronas Sepang International Circuit",
+    "country": "Malaysia",
+    "startDate": "2027-01-31",
+    "endDate": "2027-02-01",
+    "test": true
+  },
+  "category": {
+    "id": "e8c110ad-64aa-4e8e-8a86-f2f152f6a942",
+    "name": "MotoGP™",
+    "legacyId": 3
+  },
+  "sessions": []
+}

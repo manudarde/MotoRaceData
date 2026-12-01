@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "year": 2027,
+  "event": {
+    "id": "07de47da-64d3-4db8-b89e-ef945c0dae4d",
+    "name": "VALENCIA TEST",
+    "circuit": "Circuit Ricardo Tormo",
+    "country": "Spain",
+    "startDate": "2026-12-01",
+    "endDate": "2026-12-01",
+    "test": true
+  },
+  "category": {
+    "id": "e8c110ad-64aa-4e8e-8a86-f2f152f6a942",
+    "name": "MotoGP™",
+    "legacyId": 3
+  },
+  "sessions": [
+    {
+      "id": "100c8faf-1557-457d-bb50-1842ccc26cdd",
+      "type": "FP",
+      "number": 1,
+      "status": "FINISHED",
+      "date": "2026-12-01T10:00:00+00:00",
+      "classification": []
+    },
+    {
+      "id": "5f1ced13-b95c-4258-ac88-73623ba34894",
+      "type": "FP",
+      "number": 2,
+      "status": "FINISHED",
+      "date": "2026-12-01T13:20:00+00:00",
+      "classification": []
+    }
+  ]
+}

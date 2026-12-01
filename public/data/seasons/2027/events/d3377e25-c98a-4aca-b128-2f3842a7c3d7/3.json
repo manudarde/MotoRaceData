@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "year": 2027,
+  "event": {
+    "id": "d3377e25-c98a-4aca-b128-2f3842a7c3d7",
+    "name": "JEREZ MOTO2 TEST",
+    "circuit": "Circuito de Jerez - Ángel Nieto",
+    "country": "Spain",
+    "startDate": "2027-02-20",
+    "endDate": "2027-02-21",
+    "test": true
+  },
+  "category": {
+    "id": "e8c110ad-64aa-4e8e-8a86-f2f152f6a942",
+    "name": "MotoGP™",
+    "legacyId": 3
+  },
+  "sessions": []
+}

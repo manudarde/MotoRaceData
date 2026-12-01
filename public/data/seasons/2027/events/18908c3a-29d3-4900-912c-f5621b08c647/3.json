@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "year": 2027,
+  "event": {
+    "id": "18908c3a-29d3-4900-912c-f5621b08c647",
+    "name": "BURIRAM TEST",
+    "circuit": "Chang International Circuit",
+    "country": "Thailand",
+    "startDate": "2027-02-06",
+    "endDate": "2027-02-07",
+    "test": true
+  },
+  "category": {
+    "id": "e8c110ad-64aa-4e8e-8a86-f2f152f6a942",
+    "name": "MotoGP™",
+    "legacyId": 3
+  },
+  "sessions": []
+}

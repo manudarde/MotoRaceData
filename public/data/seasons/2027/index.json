@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "year": 2027,
+  "seasonId": "961b11ab-74b6-4eef-948f-e58568631d14",
+  "categories": [
+    {
+      "id": "e8c110ad-64aa-4e8e-8a86-f2f152f6a942",
+      "name": "MotoGP™",
+      "legacyId": 3
+    }
+  ],
+  "events": [
+    {
+      "id": "07de47da-64d3-4db8-b89e-ef945c0dae4d",
+      "name": "VALENCIA TEST",
+      "circuit": "Circuit Ricardo Tormo",
+      "country": "Spain",
+      "startDate": "2026-12-01",
+      "endDate": "2026-12-01",
+      "test": true
+    },
+    {
+      "id": "89f05940-52b9-49b8-827d-30f1bb2d4fc9",
+      "name": "SEPANG TEST",
+      "circuit": "Petronas Sepang International Circuit",
+      "country": "Malaysia",
+      "startDate": "2027-01-31",
+      "endDate": "2027-02-01",
+      "test": true
+    },
+    {
+      "id": "18908c3a-29d3-4900-912c-f5621b08c647",
+      "name": "BURIRAM TEST",
+      "circuit": "Chang International Circuit",
+      "country": "Thailand",
+      "startDate": "2027-02-06",
+      "endDate": "2027-02-07",
+      "test": true
+    },
+    {
+      "id": "1f0cf494-7a18-4e0e-9ef0-890125eb1441",
+      "name": "JEREZ MOTO3 TEST",
+      "circuit": "Circuito de Jerez - Ángel Nieto",
+      "country": "Spain",
+      "startDate": "2027-02-18",
+      "endDate": "2027-02-19",
+      "test": true
+    },
+    {
+      "id": "d3377e25-c98a-4aca-b128-2f3842a7c3d7",
+      "name": "JEREZ MOTO2 TEST",
+      "circuit": "Circuito de Jerez - Ángel Nieto",
+      "country": "Spain",
+      "startDate": "2027-02-20",
+      "endDate": "2027-02-21",
+      "test": true
+    }
+  ]
+}

@@ -1,14 +1,19 @@
 {
   "schemaVersion": 1,
-  "revision": "20261129133011",
-  "generatedAt": "2026-11-29T13:30:11.231Z",
+  "revision": "20261201224125",
+  "generatedAt": "2026-12-01T22:41:25.728Z",
   "source": "https://api.motogp.pulselive.com/motogp/v1",
-  "currentSeason": 2026,
+  "currentSeason": 2027,
   "seasons": [
+    {
+      "year": 2027,
+      "id": "961b11ab-74b6-4eef-948f-e58568631d14",
+      "current": true
+    },
     {
       "year": 2026,
       "id": "e88b4e43-2209-47aa-8e83-0e0b1cedde6e",
-      "current": true
+      "current": false
     },
     {
       "year": 2025,
