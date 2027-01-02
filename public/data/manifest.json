@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "revision": "20270101125224",
-  "generatedAt": "2027-01-01T12:52:24.427Z",
+  "revision": "20270102113145",
+  "generatedAt": "2027-01-02T11:31:45.628Z",
   "source": "https://api.motogp.pulselive.com/motogp/v1",
   "currentSeason": 2027,
   "seasons": [
